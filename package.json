@@ -1,0 +1,23 @@
+{
+  "name": "client-portal-supabase",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Client portal on React and Supabase: projects, tasks, files and invoices, with row level security, Stripe Checkout and Airtable sync.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node tests/rls.test.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.2",
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.1"
+  }
+}
